@@ -1,0 +1,497 @@
+{
+  "Uuid": "4fa05486-6120-4cf0-892c-ad3f09e89492",
+  "IsCustomNode": false,
+  "Description": "",
+  "Name": "MEP Level Rehost Keep Position",
+  "ElementResolver": {
+    "ResolutionMap": {}
+  },
+  "Inputs": [
+    {
+      "Id": "b7778cca690b4bebb927a573879d8741",
+      "Name": "01_Select MEP Elements",
+      "Type": "selection",
+      "Type2": "hostSelection",
+      "Value": "da714e60-b17c-4fc9-b8eb-54a17e98ab88-0052af09,da714e60-b17c-4fc9-b8eb-54a17e98ab88-0052af63,389a3933-0d2a-4202-b724-5fff0cb78f96-0058c618,8b53d777-e7c7-419a-b07d-705fcb5d765e-006513c6,8b53d777-e7c7-419a-b07d-705fcb5d765e-0065157b,8b53d777-e7c7-419a-b07d-705fcb5d765e-0065159d,8b53d777-e7c7-419a-b07d-705fcb5d765e-00651775,8b53d777-e7c7-419a-b07d-705fcb5d765e-006518df,8b53d777-e7c7-419a-b07d-705fcb5d765e-0065197e,8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a00,8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a23,8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a4e,8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a9f,8b53d777-e7c7-419a-b07d-705fcb5d765e-00652899,e364cc8c-00b2-4eb0-b1b8-f908153f9179-0068ea89,e364cc8c-00b2-4eb0-b1b8-f908153f9179-0068ea8a,e364cc8c-00b2-4eb0-b1b8-f908153f9179-0068ea8c,036d8156-f6b7-492e-8ee3-8a2794c098f3-00694749,19544d19-ae46-4ad3-9c1c-30433ddd0566-0069681f,19544d19-ae46-4ad3-9c1c-30433ddd0566-00696822,19544d19-ae46-4ad3-9c1c-30433ddd0566-00696827,19544d19-ae46-4ad3-9c1c-30433ddd0566-00696841,f06c69fb-f0e6-4bb4-9075-18c328a1a79f-006a5309,851a956c-aa87-4d5f-a4b1-2578f774111a-006bfda2,851a956c-aa87-4d5f-a4b1-2578f774111a-006c0ca9,851a956c-aa87-4d5f-a4b1-2578f774111a-006c0cac",
+      "Description": "Select multiple elements from the Revit document.",
+      "SelectedIndex": 0
+    },
+    {
+      "Id": "a01f4984578d418091a5c6eec073a67d",
+      "Name": "02_Select Target FFL Level",
+      "Type": "selection",
+      "Type2": "dropdownSelection",
+      "Value": "02 - Second Floor Level",
+      "Description": "Select a level in the active document",
+      "SelectedIndex": 1
+    },
+    {
+      "Id": "95f0ac3362a84e579e64f4346f6bcfa0",
+      "Name": "03_Dry Run True = Check Only / False = Apply",
+      "Type": "boolean",
+      "Type2": "boolean",
+      "Value": "true",
+      "Description": "Enables selection between True and False",
+      "SelectedIndex": 0
+    },
+    {
+      "Id": "cff535735cf148c7bd49caa153b34420",
+      "Name": "04_Include Connected Fittings / Accessories",
+      "Type": "boolean",
+      "Type2": "boolean",
+      "Value": "true",
+      "Description": "Enables selection between True and False",
+      "SelectedIndex": 0
+    },
+    {
+      "Id": "0d9ad2ca36a4422d87592c66df306141",
+      "Name": "05_Keep Position If Revit Moves Element",
+      "Type": "boolean",
+      "Type2": "boolean",
+      "Value": "false",
+      "Description": "Enables selection between True and False",
+      "SelectedIndex": 0
+    }
+  ],
+  "Outputs": [],
+  "Nodes": [
+    {
+      "ConcreteType": "Dynamo.Nodes.DSModelElementsSelection, DSRevitNodesUI",
+      "NodeType": "ExtensionNode",
+      "InstanceId": [
+        "da714e60-b17c-4fc9-b8eb-54a17e98ab88-0052af09",
+        "da714e60-b17c-4fc9-b8eb-54a17e98ab88-0052af63",
+        "389a3933-0d2a-4202-b724-5fff0cb78f96-0058c618",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-006513c6",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-0065157b",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-0065159d",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-00651775",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-006518df",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-0065197e",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a00",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a23",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a4e",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-00651a9f",
+        "8b53d777-e7c7-419a-b07d-705fcb5d765e-00652899",
+        "e364cc8c-00b2-4eb0-b1b8-f908153f9179-0068ea89",
+        "e364cc8c-00b2-4eb0-b1b8-f908153f9179-0068ea8a",
+        "e364cc8c-00b2-4eb0-b1b8-f908153f9179-0068ea8c",
+        "036d8156-f6b7-492e-8ee3-8a2794c098f3-00694749",
+        "19544d19-ae46-4ad3-9c1c-30433ddd0566-0069681f",
+        "19544d19-ae46-4ad3-9c1c-30433ddd0566-00696822",
+        "19544d19-ae46-4ad3-9c1c-30433ddd0566-00696827",
+        "19544d19-ae46-4ad3-9c1c-30433ddd0566-00696841",
+        "f06c69fb-f0e6-4bb4-9075-18c328a1a79f-006a5309",
+        "851a956c-aa87-4d5f-a4b1-2578f774111a-006bfda2",
+        "851a956c-aa87-4d5f-a4b1-2578f774111a-006c0ca9",
+        "851a956c-aa87-4d5f-a4b1-2578f774111a-006c0cac"
+      ],
+      "Id": "b7778cca690b4bebb927a573879d8741",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "a11fde7a953146789c0aa6e5f0dc2aed",
+          "Name": "Elements",
+          "Description": "The selected elements.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Select multiple elements from the Revit document."
+    },
+    {
+      "ConcreteType": "DSRevitNodesUI.Levels, DSRevitNodesUI",
+      "SelectedIndex": 1,
+      "SelectedString": "02 - Second Floor Level",
+      "Id": "a01f4984578d418091a5c6eec073a67d",
+      "NodeType": "ExtensionNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "7fe938662aab4c1aa9425969b9f877d8",
+          "Name": "Levels",
+          "Description": "The selected Levels",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Select a level in the active document"
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.BoolSelector, CoreNodeModels",
+      "Id": "95f0ac3362a84e579e64f4346f6bcfa0",
+      "NodeType": "BooleanInputNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "16434ca6ddfc4dc5aa77c3ef6c5c1710",
+          "Name": "",
+          "Description": "Boolean",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Enables selection between True and False",
+      "InputValue": true
+    },
+    {
+      "ConcreteType": "PythonNodeModels.PythonNode, PythonNodeModels",
+      "Code": "import clr\r\n\r\nclr.AddReference(\"RevitAPI\")\r\nclr.AddReference(\"RevitServices\")\r\n\r\nfrom Autodesk.Revit.DB import *\r\nfrom Autodesk.Revit.DB.Mechanical import *\r\nfrom Autodesk.Revit.DB.Plumbing import *\r\nfrom RevitServices.Persistence import DocumentManager\r\nfrom RevitServices.Transactions import TransactionManager\r\n\r\ndoc = DocumentManager.Instance.CurrentDBDocument\r\n\r\n# =====================================================\r\n# INPUTS\r\n# =====================================================\r\n\r\nelements_input = IN[0]          # Select Model Elements\r\ntarget_level_input = IN[1]      # Levels dropdown\r\ndry_run = IN[2]                 # True = report only, False = update\r\ninclude_connected = IN[3]       # True = include fittings/accessories/diffusers connected to selected pipes/ducts\r\nmove_back_if_shifted = IN[4]    # True = if Revit shifts element, move it back\r\n\r\n\r\n# =====================================================\r\n# BASIC HELPERS\r\n# =====================================================\r\n\r\ndef flatten(x):\r\n    result = []\r\n    if isinstance(x, list):\r\n        for i in x:\r\n            result.extend(flatten(i))\r\n    else:\r\n        result.append(x)\r\n    return result\r\n\r\ndef mm(v):\r\n    return round(v * 304.8, 2)\r\n\r\ndef unwrap_list(x):\r\n    return [UnwrapElement(i) for i in flatten(x) if i]\r\n\r\nelements = unwrap_list(elements_input)\r\ntarget_level_list = unwrap_list(target_level_input)\r\ntarget_level = target_level_list[0] if target_level_list else None\r\n\r\n\r\n# =====================================================\r\n# CONNECTOR HELPERS\r\n# =====================================================\r\n\r\ndef get_connector_manager(el):\r\n    try:\r\n        # Pipes, ducts, cable trays, conduits\r\n        if hasattr(el, \"ConnectorManager\") and el.ConnectorManager:\r\n            return el.ConnectorManager\r\n    except:\r\n        pass\r\n\r\n    try:\r\n        # Family instances: accessories, fittings, air terminals, diffusers\r\n        if hasattr(el, \"MEPModel\") and el.MEPModel and el.MEPModel.ConnectorManager:\r\n            return el.MEPModel.ConnectorManager\r\n    except:\r\n        pass\r\n\r\n    return None\r\n\r\ndef get_connected_elements(seed_elements):\r\n    \"\"\"\r\n    One-step connector expansion:\r\n    If selected pipe/duct is connected to valve/fitting/diffuser,\r\n    this adds those connected elements also.\r\n    \"\"\"\r\n    result = {}\r\n    \r\n    for el in seed_elements:\r\n        try:\r\n            result[el.Id.IntegerValue] = el\r\n            cm = get_connector_manager(el)\r\n            if cm is None:\r\n                continue\r\n\r\n            for c in cm.Connectors:\r\n                try:\r\n                    for ref in c.AllRefs:\r\n                        try:\r\n                            owner = ref.Owner\r\n                            if owner is None:\r\n                                continue\r\n                            if owner.Id.IntegerValue == el.Id.IntegerValue:\r\n                                continue\r\n                            if owner.Category is None:\r\n                                continue\r\n                            result[owner.Id.IntegerValue] = owner\r\n                        except:\r\n                            pass\r\n                except:\r\n                    pass\r\n        except:\r\n            pass\r\n\r\n    return list(result.values())\r\n\r\n\r\n# =====================================================\r\n# PARAMETER HELPERS\r\n# =====================================================\r\n\r\ndef get_param_bip(el, bip_name):\r\n    try:\r\n        bip = getattr(BuiltInParameter, bip_name)\r\n        return el.get_Parameter(bip)\r\n    except:\r\n        return None\r\n\r\ndef get_level_candidates(el):\r\n    candidates = []\r\n\r\n    # Visible names first\r\n    for name in [\r\n        \"Level\",\r\n        \"Reference Level\",\r\n        \"Host Level\",\r\n        \"Schedule Level\",\r\n        \"Base Level\"\r\n    ]:\r\n        try:\r\n            p = el.LookupParameter(name)\r\n            if p and p.StorageType == StorageType.ElementId:\r\n                lvl = doc.GetElement(p.AsElementId())\r\n                if isinstance(lvl, Level):\r\n                    candidates.append((p, lvl, name))\r\n        except:\r\n            pass\r\n\r\n    # Built-in parameters\r\n    for bip_name in [\r\n        \"FAMILY_LEVEL_PARAM\",\r\n        \"INSTANCE_REFERENCE_LEVEL_PARAM\",\r\n        \"INSTANCE_SCHEDULE_ONLY_LEVEL_PARAM\",\r\n        \"SCHEDULE_LEVEL_PARAM\",\r\n        \"RBS_START_LEVEL_PARAM\",\r\n        \"RBS_REFERENCE_LEVEL_PARAM\",\r\n        \"RBS_HOST_LEVEL_PARAM\"\r\n    ]:\r\n        p = get_param_bip(el, bip_name)\r\n        if p and p.StorageType == StorageType.ElementId:\r\n            try:\r\n                lvl = doc.GetElement(p.AsElementId())\r\n                if isinstance(lvl, Level):\r\n                    candidates.append((p, lvl, bip_name))\r\n            except:\r\n                pass\r\n\r\n    # Prefer writable level parameter\r\n    for p, lvl, name in candidates:\r\n        if not p.IsReadOnly:\r\n            return p, lvl, name\r\n\r\n    # If all are read-only, return first for reporting\r\n    if candidates:\r\n        return candidates[0]\r\n\r\n    return None, None, None\r\n\r\ndef get_offset_candidates(el):\r\n    candidates = []\r\n\r\n    # Visible names first, based on your screenshots\r\n    for name in [\r\n        \"Elevation from Level\",\r\n        \"Offset from Host\",\r\n        \"Offset from Level\",\r\n        \"Offset\",\r\n        \"Middle Elevation\",\r\n        \"Start Offset\",\r\n        \"End Offset\"\r\n    ]:\r\n        try:\r\n            p = el.LookupParameter(name)\r\n            if p and p.StorageType == StorageType.Double:\r\n                candidates.append((p, name))\r\n        except:\r\n            pass\r\n\r\n    # Built-ins\r\n    for bip_name in [\r\n        \"INSTANCE_FREE_HOST_OFFSET_PARAM\",\r\n        \"INSTANCE_ELEVATION_PARAM\",\r\n        \"RBS_OFFSET_PARAM\",\r\n        \"RBS_START_OFFSET_PARAM\",\r\n        \"RBS_END_OFFSET_PARAM\",\r\n        \"RBS_PIPE_START_OFFSET_PARAM\",\r\n        \"RBS_PIPE_END_OFFSET_PARAM\",\r\n        \"RBS_CURVE_ELEM_OFFSET_PARAM\"\r\n    ]:\r\n        p = get_param_bip(el, bip_name)\r\n        if p and p.StorageType == StorageType.Double:\r\n            candidates.append((p, bip_name))\r\n\r\n    # Prefer writable offset parameter\r\n    for p, name in candidates:\r\n        if not p.IsReadOnly:\r\n            return p, name\r\n\r\n    # If all are read-only, return first for reporting\r\n    if candidates:\r\n        return candidates[0]\r\n\r\n    return None, None\r\n\r\ndef get_bbox_center(el):\r\n    try:\r\n        bbox = el.get_BoundingBox(None)\r\n        if bbox:\r\n            return XYZ(\r\n                (bbox.Min.X + bbox.Max.X) / 2.0,\r\n                (bbox.Min.Y + bbox.Max.Y) / 2.0,\r\n                (bbox.Min.Z + bbox.Max.Z) / 2.0\r\n            )\r\n    except:\r\n        pass\r\n    return None\r\n\r\n\r\n# =====================================================\r\n# ELEMENT COLLECTION\r\n# =====================================================\r\n\r\nif include_connected:\r\n    process_elements = get_connected_elements(elements)\r\nelse:\r\n    process_elements = elements\r\n\r\n\r\n# =====================================================\r\n# MAIN PROCESS\r\n# =====================================================\r\n\r\nresults = []\r\n\r\nif not isinstance(target_level, Level):\r\n    OUT = \"ERROR: IN[1] is not a valid Revit Level. Use Levels dropdown and choose target level.\"\r\nelse:\r\n\r\n    if not dry_run:\r\n        TransactionManager.Instance.EnsureInTransaction(doc)\r\n\r\n    for el in process_elements:\r\n        try:\r\n            eid = el.Id.IntegerValue\r\n            cat = el.Category.Name if el.Category else \"No Category\"\r\n            old_center = get_bbox_center(el)\r\n\r\n            if isinstance(el, Level):\r\n                results.append([eid, \"SKIPPED\", cat, \"Selected/connected item is Level\"])\r\n                continue\r\n\r\n            if el.Pinned:\r\n                results.append([eid, \"SKIPPED\", cat, \"Pinned element\"])\r\n                continue\r\n\r\n            level_param, old_level, level_param_name = get_level_candidates(el)\r\n            offset_param, offset_param_name = get_offset_candidates(el)\r\n\r\n            if level_param is None or old_level is None:\r\n                results.append([\r\n                    eid,\r\n                    \"SKIPPED\",\r\n                    cat,\r\n                    \"No Level / Reference Level parameter found\"\r\n                ])\r\n                continue\r\n\r\n            if level_param.IsReadOnly:\r\n                results.append([\r\n                    eid,\r\n                    \"SKIPPED\",\r\n                    cat,\r\n                    \"Level parameter is READ ONLY\",\r\n                    \"Current Level: \" + old_level.Name,\r\n                    \"Level Param: \" + str(level_param_name),\r\n                    \"Likely host-based / face-based / ceiling-based family\"\r\n                ])\r\n                continue\r\n\r\n            if offset_param is None:\r\n                results.append([\r\n                    eid,\r\n                    \"SKIPPED\",\r\n                    cat,\r\n                    \"No offset/elevation parameter found\",\r\n                    \"Current Level: \" + old_level.Name\r\n                ])\r\n                continue\r\n\r\n            if offset_param.IsReadOnly:\r\n                results.append([\r\n                    eid,\r\n                    \"SKIPPED\",\r\n                    cat,\r\n                    \"Offset parameter is READ ONLY\",\r\n                    \"Current Level: \" + old_level.Name,\r\n                    \"Offset Param: \" + str(offset_param_name),\r\n                    \"Likely connected/host-based element\"\r\n                ])\r\n                continue\r\n\r\n            old_offset = offset_param.AsDouble()\r\n\r\n            # Preserve physical Z position based on current level + current offset\r\n            absolute_z = old_level.Elevation + old_offset\r\n\r\n            # New offset relative to new target level\r\n            new_offset = absolute_z - target_level.Elevation\r\n\r\n            if dry_run:\r\n                results.append([\r\n                    eid,\r\n                    \"DRY RUN ONLY\",\r\n                    cat,\r\n                    \"Old Level: \" + old_level.Name,\r\n                    \"Target Level: \" + target_level.Name,\r\n                    \"Old Offset mm: \" + str(mm(old_offset)),\r\n                    \"New Offset mm: \" + str(mm(new_offset)),\r\n                    \"Level Param: \" + str(level_param_name),\r\n                    \"Offset Param: \" + str(offset_param_name)\r\n                ])\r\n                continue\r\n\r\n            # Change level and offset\r\n            level_param.Set(target_level.Id)\r\n            offset_param.Set(new_offset)\r\n            doc.Regenerate()\r\n\r\n            moved_back_mm = 0\r\n\r\n            # If Revit physically moved it, put it back\r\n            if move_back_if_shifted:\r\n                new_center = get_bbox_center(el)\r\n                if old_center and new_center:\r\n                    delta = old_center - new_center\r\n                    if abs(delta.Z) > (1.0 / 304.8):\r\n                        ElementTransformUtils.MoveElement(doc, el.Id, delta)\r\n                        moved_back_mm = mm(delta.Z)\r\n                        doc.Regenerate()\r\n\r\n            # Confirm level after update\r\n            confirm_level_param, confirm_level, confirm_level_param_name = get_level_candidates(el)\r\n            confirm_name = confirm_level.Name if confirm_level else \"Could not confirm\"\r\n\r\n            results.append([\r\n                eid,\r\n                \"UPDATED\",\r\n                cat,\r\n                \"Old Level: \" + old_level.Name,\r\n                \"Confirmed Level: \" + confirm_name,\r\n                \"Target Level: \" + target_level.Name,\r\n                \"Old Offset mm: \" + str(mm(old_offset)),\r\n                \"New Offset mm: \" + str(mm(new_offset)),\r\n                \"Moved Back mm: \" + str(moved_back_mm),\r\n                \"Level Param: \" + str(level_param_name),\r\n                \"Offset Param: \" + str(offset_param_name)\r\n            ])\r\n\r\n        except Exception as e:\r\n            results.append([\r\n                el.Id.IntegerValue if el else \"Unknown\",\r\n                \"ERROR\",\r\n                str(e)\r\n            ])\r\n\r\n    if not dry_run:\r\n        TransactionManager.Instance.TransactionTaskDone()\r\n\r\n    OUT = {\r\n        \"Target Level\": target_level.Name,\r\n        \"Target Level Elevation mm\": mm(target_level.Elevation),\r\n        \"Input Selected Elements\": len(elements),\r\n        \"Total Elements Processed Including Connected\": len(process_elements),\r\n        \"Dry Run\": dry_run,\r\n        \"Include Connected\": include_connected,\r\n        \"Results\": results\r\n    }",
+      "Engine": "CPython3",
+      "EngineName": "CPython3",
+      "VariableInputPorts": true,
+      "Id": "75a30ae11c40460bbd2293b7e143d1f3",
+      "NodeType": "PythonScriptNode",
+      "Inputs": [
+        {
+          "Id": "37c6ea1787c94166acd650a5494ea1c4",
+          "Name": "IN[0]",
+          "Description": "Input #0",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "0c86b12eebed49e79fcf1b4b8e4d0609",
+          "Name": "IN[1]",
+          "Description": "Input #1",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "b152ff7ba9934bbca612a73f2bfcf307",
+          "Name": "IN[2]",
+          "Description": "Input #2",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "e3da0423df3e4c36a039b1c35e969f9a",
+          "Name": "IN[3]",
+          "Description": "Input #3",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "8237293672c4496bb525e80045717215",
+          "Name": "IN[4]",
+          "Description": "Input #4",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "3eb8d98472b849aab3ffb54145eb8dc0",
+          "Name": "OUT",
+          "Description": "Result of the python script",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Runs an embedded Python script."
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Watch, CoreNodeModels",
+      "WatchWidth": 200.0,
+      "WatchHeight": 200.0,
+      "Id": "02e61c8daa2a42c3a4d4b1f52ec6bf77",
+      "NodeType": "ExtensionNode",
+      "Inputs": [
+        {
+          "Id": "0046292e4047409aa2bb2eb4697ed3db",
+          "Name": "",
+          "Description": "Node to show output from",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "799d8adbdb6544f8aa87ac0db8c7cccc",
+          "Name": "",
+          "Description": "Node output",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Visualizes a node's output"
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Watch, CoreNodeModels",
+      "WatchWidth": 200.0,
+      "WatchHeight": 200.0,
+      "Id": "e40f28d80e27435088b535e0e81a321d",
+      "NodeType": "ExtensionNode",
+      "Inputs": [
+        {
+          "Id": "48b82cceb24a46828fe4917f091449f0",
+          "Name": "",
+          "Description": "Node to show output from",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "a4609ee6ad584bd095d8aae6c34a9f28",
+          "Name": "",
+          "Description": "Node output",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Visualizes a node's output"
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.BoolSelector, CoreNodeModels",
+      "Id": "cff535735cf148c7bd49caa153b34420",
+      "NodeType": "BooleanInputNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "5f147520cb9d43d7a77100fdd47a7783",
+          "Name": "",
+          "Description": "Boolean",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Enables selection between True and False",
+      "InputValue": true
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.BoolSelector, CoreNodeModels",
+      "Id": "0d9ad2ca36a4422d87592c66df306141",
+      "NodeType": "BooleanInputNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "0d8009d2083640e19b3e36aa16972bc6",
+          "Name": "",
+          "Description": "Boolean",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Enables selection between True and False",
+      "InputValue": false
+    }
+  ],
+  "Connectors": [
+    {
+      "Start": "a11fde7a953146789c0aa6e5f0dc2aed",
+      "End": "37c6ea1787c94166acd650a5494ea1c4",
+      "Id": "95350e197bd342cc84a350518f4d9620",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "a11fde7a953146789c0aa6e5f0dc2aed",
+      "End": "48b82cceb24a46828fe4917f091449f0",
+      "Id": "b8a7fa4babae46f6982a32c2f0a46cab",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "7fe938662aab4c1aa9425969b9f877d8",
+      "End": "0c86b12eebed49e79fcf1b4b8e4d0609",
+      "Id": "776958c1c9a04952bde90056a124c0d9",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "16434ca6ddfc4dc5aa77c3ef6c5c1710",
+      "End": "b152ff7ba9934bbca612a73f2bfcf307",
+      "Id": "16c570f5e44446e0855b84a1067fdfdf",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "3eb8d98472b849aab3ffb54145eb8dc0",
+      "End": "0046292e4047409aa2bb2eb4697ed3db",
+      "Id": "7969a04fa3d3496f92a8a8ffd316a5e4",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "5f147520cb9d43d7a77100fdd47a7783",
+      "End": "e3da0423df3e4c36a039b1c35e969f9a",
+      "Id": "2be3ef70ac934ef8a60d8942e9293038",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "0d8009d2083640e19b3e36aa16972bc6",
+      "End": "8237293672c4496bb525e80045717215",
+      "Id": "638f0b6d1e764cdb82c3dc9a5ae2c2ab",
+      "IsHidden": "False"
+    }
+  ],
+  "Dependencies": [],
+  "NodeLibraryDependencies": [],
+  "Thumbnail": "",
+  "GraphDocumentationURL": null,
+  "ExtensionWorkspaceData": [
+    {
+      "ExtensionGuid": "28992e1d-abb9-417f-8b1b-05e053bee670",
+      "Name": "Properties",
+      "Version": "2.19",
+      "Data": {}
+    },
+    {
+      "ExtensionGuid": "DFBD9CC0-DB40-457A-939E-8C8555555A9D",
+      "Name": "Generative Design",
+      "Version": "6.1",
+      "Data": {}
+    }
+  ],
+  "Author": "",
+  "Linting": {
+    "activeLinter": "None",
+    "activeLinterId": "7b75fb44-43fd-4631-a878-29f4d5d8399a",
+    "warningCount": 0,
+    "errorCount": 0
+  },
+  "Bindings": [],
+  "View": {
+    "Dynamo": {
+      "ScaleFactor": 1.0,
+      "HasRunWithoutCrash": true,
+      "IsVisibleInDynamoLibrary": true,
+      "Version": "2.18.1.5096",
+      "RunType": "Manual",
+      "RunPeriod": "1000"
+    },
+    "Camera": {
+      "Name": "_Background Preview",
+      "EyeX": -17.0,
+      "EyeY": 24.0,
+      "EyeZ": 50.0,
+      "LookX": 12.0,
+      "LookY": -13.0,
+      "LookZ": -58.0,
+      "UpX": 0.0,
+      "UpY": 1.0,
+      "UpZ": 0.0
+    },
+    "ConnectorPins": [],
+    "NodeViews": [
+      {
+        "Id": "b7778cca690b4bebb927a573879d8741",
+        "Name": "01_Select MEP Elements",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 226.41888683957393,
+        "Y": -71.557595065171142
+      },
+      {
+        "Id": "a01f4984578d418091a5c6eec073a67d",
+        "Name": "02_Select Target FFL Level",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 235.61449297104576,
+        "Y": 253.82791196378298
+      },
+      {
+        "Id": "95f0ac3362a84e579e64f4346f6bcfa0",
+        "Name": "03_Dry Run True = Check Only / False = Apply",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 239.14441345958681,
+        "Y": 419.02819082750153
+      },
+      {
+        "Id": "75a30ae11c40460bbd2293b7e143d1f3",
+        "Name": "Level correction",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 945.06013737689818,
+        "Y": 159.2260428708843
+      },
+      {
+        "Id": "02e61c8daa2a42c3a4d4b1f52ec6bf77",
+        "Name": "Watch",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 1199.8343124695564,
+        "Y": 215.05393920251379
+      },
+      {
+        "Id": "e40f28d80e27435088b535e0e81a321d",
+        "Name": "Watch",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 763.2149903893619,
+        "Y": -154.97013106631923
+      },
+      {
+        "Id": "cff535735cf148c7bd49caa153b34420",
+        "Name": "04_Include Connected Fittings / Accessories",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 239.78362804247297,
+        "Y": 614.11148484103671
+      },
+      {
+        "Id": "0d9ad2ca36a4422d87592c66df306141",
+        "Name": "05_Keep Position If Revit Moves Element",
+        "IsSetAsInput": true,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 240.3273012490763,
+        "Y": 772.67355991853992
+      }
+    ],
+    "Annotations": [],
+    "X": 19.794584439696735,
+    "Y": 192.57063390503816,
+    "Zoom": 0.38249053144322193
+  }
+}
